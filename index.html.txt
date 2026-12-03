@@ -1,0 +1,751 @@
+DE-ØFFICIAL WEBSITES
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DE ØFFICIAL | Digital Solutions</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        
+/* DE ØFFICIAL — BLUE AND WHITE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #243247;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    color: #123b70;
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 3px solid #1769aa;
+}
+
+header h1 {
+    color: #123b70;
+    margin-bottom: 8px;
+}
+
+nav {
+    background: #123b70;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8ecbff;
+}
+
+section {
+    background: #ffffff;
+    margin: 25px auto;
+    padding: 30px 20px;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #123b70;
+}
+
+p {
+    color: #45566d;
+}
+
+.hero {
+    padding: 75px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #e8f3ff, #ffffff);
+    border-radius: 12px;
+    border: 1px solid #d5e5f5;
+}
+
+.hero-label {
+    color: #1769aa;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    color: #123b70;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h2 {
+    color: #123b70;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 17px;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.button {
+    background: #1769aa;
+    color: white;
+    border: 2px solid #1769aa;
+    padding: 13px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #123b70;
+    border-color: #123b70;
+}
+
+.secondary-button {
+    background: white;
+    color: #1769aa;
+}
+
+.secondary-button:hover {
+    background: #e8f3ff;
+    color: #123b70;
+}
+
+.hero-bottom {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #1769aa;
+    font-weight: bold;
+}
+
+button,
+.btn {
+    background: #1769aa;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover,
+.btn:hover {
+    background: #123b70;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #d5e5f5;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.social-links a {
+    color: #1769aa;
+    margin: 8px;
+    text-decoration: none;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 7px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    color: #8ecbff;
+}
+
+.footer-project a {
+    color: #8ecbff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer,
+.site-footer {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+}
+
+footer p,
+.site-footer p {
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    section {
+        margin: 15px 10px;
+        padding: 22px 15px;
+    }
+
+    .hero {
+        padding: 35px 15px;
+    }
+}
+ </style>
+</head>
+
+<body>
+
+   
+<header>
+    <h2>DE ØFFICIAL</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#founder">Founder</a>
+        <a href="#skills">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+
+    <p class="hero-label">WELCOME TO DE ØFFICIAL</p>
+
+    <h1>Digital Solutions.<br>Built for Growth.</h1>
+
+    <p class="hero-description">
+        We are a digital solutions brand committed to helping
+        individuals and businesses grow through technology,
+        creativity and innovation.
+    </p>
+
+    <p class="hero-description">
+        From professional website design and graphic design
+        to digital business support and innovative technology
+        projects, we turn ideas into practical solutions.
+    </p>
+
+    <div class="hero-actions">
+        <a href="#skills" class="button">
+            Explore Our Services
+        </a>
+
+        <a href="#projects" class="button secondary-button">
+            View Our Projects
+        </a>
+    </div>
+
+    <p class="hero-bottom">
+        Serving individuals and businesses in Nigeria and beyond.
+    </p>
+
+</section>
+
+   
+
+<section id="home" class="hero">
+
+    <h1>DE ØFFICIAL</h1>
+
+    <h2>Digital Solutions. Built for Growth.</h2>
+
+    <p>
+        We help individuals and businesses build their digital presence
+        through professional websites, online solutions and reliable
+        digital support.
+    </p>
+
+    <div style="margin: 30px auto; max-width: 250px;">
+        <div style="
+            height: 220px;
+            border: 2px dashed #1769aa;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            color: #1769aa;
+            padding: 15px;
+        ">
+            Founder Photograph Coming Soon
+        </div>
+    </div>
+
+    <p><strong>Founded by the Founder of DE ØFFICIAL</strong></p>
+
+    <a href="#contact" class="button">
+        Contact Us
+    </a>
+
+</section>
+
+    
+
+<section id="about">
+
+    <h2>About DE ØFFICIAL</h2>
+
+    <p>
+        DE ØFFICIAL is a Technology & Digital Innovation Company
+        committed to developing practical digital solutions,
+        creative services and technology-driven platforms
+        that empower individuals and businesses.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <div class="card-icon">🏢</div>
+            <h3>Who We Are</h3>
+            <p>
+                We are an ambitious technology brand focused
+                on digital solutions, innovation and helping
+                individuals and businesses succeed in an
+                increasingly digital world.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💡</div>
+            <h3>What We Do</h3>
+            <p>
+                We provide website design, graphic design,
+                digital business support and technology-based
+                solutions while developing innovative
+                digital platforms and products.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>
+                To make technology more accessible by
+                delivering reliable digital services,
+                creative solutions and useful innovations
+                that create real value.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Our Vision</h3>
+            <p>
+                To build a trusted technology and digital
+                innovation brand with a growing presence
+                across Nigeria and international markets.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🤝</div>
+            <h3>Our Commitment</h3>
+            <p>
+                We believe in professionalism, creativity,
+                continuous improvement and building
+                solutions that meet real needs.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Our Approach</h3>
+            <p>
+                We combine technology, creative thinking
+                and practical business ideas to develop
+                solutions for individuals, businesses
+                and future opportunities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="founder">
+
+    <h2>Meet the Founder</h2>
+
+    <div style="
+        max-width: 250px;
+        height: 260px;
+        margin: 25px auto;
+        border: 2px dashed #1769aa;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: #e8f3ff;
+        color: #1769aa;
+        padding: 15px;
+    ">
+        Founder Photograph Coming Soon
+    </div>
+
+    <h2 style="text-align:center;">
+        CHUKWUNENYE OLUEBUBE DIVINE
+    </h2>
+
+    <p style="text-align:center;">
+        <strong>Founder & Chief Executive Officer (CEO)</strong>
+        <br>
+        DE ØFFICIAL
+    </p>
+
+    <div class="card">
+        <h3>Personal Background</h3>
+        <p>
+            An ambitious and growth-driven individual
+            with a passion for entrepreneurship, technology
+            and personal development. I believe in continuous
+            learning, taking initiative and turning ideas
+            into meaningful opportunities.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>My Roots</h3>
+        <p>
+            Ebenator Ekwe, Umuezeala,
+            Isu Local Government Area,
+            Imo State, Nigeria.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Educational Background</h3>
+        <p>
+            I completed my secondary education at
+            HOPEBAY COLLEGE, OKOKOMAIKO, Ojo,
+            Lagos State. After graduation, I undertook
+            an eight-month professional training programme
+            to further develop my knowledge and practical skills.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Interest in Technology and Business</h3>
+        <p>
+            My interest in technology and business comes
+            from my passion for innovation, creativity
+            and finding practical solutions to everyday challenges.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Why I Founded DE ØFFICIAL</h3>
+        <p>
+            DE ØFFICIAL originated as a nickname I was
+            popularly known by. Over time, I turned that
+            personal identity into a business brand with
+            a vision to deliver digital solutions,
+            creativity and innovation.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>My Mission</h3>
+        <p>
+            To provide reliable digital solutions,
+            creative services and technology-driven support
+            that empower individuals and businesses
+            to achieve their goals.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>My Long-Term Vision</h3>
+        <p>
+            To build DE ØFFICIAL into a leading technology
+            brand known for innovation, creating impactful
+            digital products, developing smart business
+            solutions and connecting opportunities across
+            different industries worldwide.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>A Message to Visitors</h3>
+        <p>
+            Thank you for visiting DE ØFFICIAL.
+            I believe every great idea deserves an
+            opportunity to grow. My commitment is to
+            keep learning, innovating and creating
+            digital solutions that make a meaningful difference.
+        </p>
+    </div>
+
+</section>
+    
+
+<section id="projects">
+
+    <h2>Our Projects & Innovations</h2>
+
+    <p>
+        At DE ØFFICIAL, we don't just provide digital
+        services. We also develop technology platforms
+        and innovative products designed to solve
+        real-world problems.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <div class="card-icon">🚚</div>
+
+            <h3>LION PARCEL LOGISTICS</h3>
+
+            <p>
+                A logistics technology platform designed
+                to improve shipment registration, customer
+                management, parcel verification and
+                shipment tracking.
+            </p>
+
+            <p>
+                <strong>Project Status: In Development</strong>
+            </p>
+
+            <a href="https://lion-parcel-logistics-sqb6.netlify.app/"
+               class="button"
+               target="_blank">
+                Visit LPL Website
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">💻</div>
+
+            <h3>DE ØFFICIAL Digital Platform</h3>
+
+            <p>
+                Our digital platform for connecting
+                individuals and businesses with
+                professional services, digital products
+                and technology-driven solutions.
+            </p>
+
+            <p>
+                <strong>Project Status: In Development</strong>
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">🚀</div>
+
+            <h3>Future Technology Innovations</h3>
+
+            <p>
+                Exploring new ideas and developing
+                future digital products, software
+                solutions and technology platforms
+                across different industries.
+            </p>
+
+            <p>
+                <strong>Project Status: Planned</strong>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+ 
+
+<section id="contact">
+
+    <h2>Get in Touch With DE ØFFICIAL</h2>
+
+    <p>
+        Have a business idea, project, collaboration
+        or need professional digital support?
+        We are ready to hear from you.
+    </p>
+
+    <p>
+        Let's discuss how technology, creativity
+        and digital solutions can help you grow.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <div class="card-icon">📩</div>
+
+            <h3>Business Enquiries</h3>
+
+            <p>
+                Contact us by email for professional
+                services, project discussions,
+                partnerships and collaborations.
+            </p>
+
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=oluebubedivine44@gmail.com"
+               class="button"
+               target="_blank">
+                Send an Email
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">📱</div>
+
+            <h3>WhatsApp Support</h3>
+
+            <p>
+                Need quick assistance or want to
+                discuss a project? Chat with us
+                directly on WhatsApp.
+            </p>
+
+            <a href="https://wa.me/2349076250775"
+               class="button"
+               target="_blank">
+                Chat on WhatsApp
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">🌐</div>
+
+            <h3>Our Social Platforms</h3>
+
+            <p>
+                Follow DE ØFFICIAL and stay connected
+                with our updates, services and
+                digital innovations.
+            </p>
+
+            <div class="social-links">
+
+                <a href="https://www.tiktok.com/@rapherri665"
+                   target="_blank">
+                    TikTok
+                </a>
+
+                <a href="https://t.me/oluebubedivine01"
+                   target="_blank">
+                    Telegram
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+   
+
+<footer class="site-footer">
+
+    <h2>DE ØFFICIAL</h2>
+
+    <h3>Digital Solutions. Built for Growth.</h3>
+
+    <p>
+        A Technology & Digital Innovation Company
+        committed to empowering individuals and
+        businesses through technology, creativity
+        and practical digital solutions.
+    </p>
+
+    <div class="footer-links">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#founder">Founder</a>
+        <a href="#skills">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+    <div class="footer-project">
+
+        <p><strong>Featured Project</strong></p>
+
+        <a href="https://lion-parcel-logistics-sqb6.netlify.app/"
+           target="_blank">
+            LION PARCEL LOGISTICS
+        </a>
+
+    </div>
+
+    <p>
+        Building Digital Solutions for a Better Future.
+    </p>
+
+    <p>
+        © 2026 DE ØFFICIAL. All Rights Reserved.
+    </p>
+
+    <a href="#home">Back to Top ↑</a>
+
+</footer>
+
+</body>
+</html>
