@@ -254,6 +254,85 @@ footer p,
     margin: 0 auto;
     object-fit: contain;
 }
+
+       /* DE ØFFICIAL DARK THEME */
+
+body.dark-theme {
+    background: #101722;
+    color: #e5eaf2;
+}
+
+body.dark-theme header {
+    background: #172334;
+    color: #8ecbff;
+}
+
+body.dark-theme header h2,
+body.dark-theme h2,
+body.dark-theme .hero h1,
+body.dark-theme .hero h2,
+body.dark-theme h3 {
+    color: #8ecbff;
+}
+
+body.dark-theme nav {
+    background: #080f19;
+}
+
+body.dark-theme section,
+body.dark-theme .card {
+    background: #172334;
+    color: #e5eaf2;
+    border-color: #30445d;
+}
+
+body.dark-theme p {
+    color: #c4d0df;
+}
+
+body.dark-theme .hero {
+    background: linear-gradient(135deg, #172b43, #101722);
+    border-color: #30445d;
+}
+
+body.dark-theme .hero-label,
+body.dark-theme .hero-bottom {
+    color: #8ecbff;
+}
+
+body.dark-theme .secondary-button {
+    background: #172334;
+    color: #8ecbff;
+    border-color: #8ecbff;
+}
+
+body.dark-theme .social-links a {
+    color: #8ecbff;
+}
+
+body.dark-theme footer,
+body.dark-theme .site-footer {
+    background: #080f19;
+}
+
+body.dark-theme button,
+body.dark-theme .btn {
+    background: #1769aa;
+    color: white;
+}
+
+/* THEME SWITCH BUTTON */
+
+.theme-toggle {
+    margin: 12px;
+    padding: 10px 16px;
+    border-radius: 25px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
        
  </style>
 </head>
@@ -264,6 +343,10 @@ footer p,
 <header>
     <h2>DE ØFFICIAL</h2>
 
+   <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
+    🌙 Dark Mode
+</button>
+   
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -812,5 +895,21 @@ Imo State, Nigeria.
 
 </footer>
 
+   <script>
+function toggleTheme() {
+
+    document.body.classList.toggle("dark-theme");
+
+    const button = document.getElementById("themeToggle");
+
+    if (document.body.classList.contains("dark-theme")) {
+        button.innerHTML = "☀️ Light Mode";
+    } else {
+        button.innerHTML = "🌙 Dark Mode";
+    }
+
+}
+</script>
+   
 </body>
 </html>
