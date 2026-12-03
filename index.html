@@ -903,6 +903,7 @@ Imo State, Nigeria.
 </footer>
 
    <script>
+
 function toggleTheme() {
 
     document.body.classList.toggle("dark-theme");
@@ -916,6 +917,31 @@ function toggleTheme() {
     }
 
 }
+
+// AUTOMATIC PHONE THEME DETECTION
+
+const phoneTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+function applyPhoneTheme(event) {
+
+    document.body.classList.toggle("dark-theme", event.matches);
+
+    const button = document.getElementById("themeToggle");
+
+    if (event.matches) {
+        button.innerHTML = "☀️ Light Mode";
+    } else {
+        button.innerHTML = "🌙 Dark Mode";
+    }
+
+}
+
+// Apply phone theme when website opens
+applyPhoneTheme(phoneTheme);
+
+// Detect changes when phone theme changes
+phoneTheme.addEventListener("change", applyPhoneTheme);
+
 </script>
    
 </body>
