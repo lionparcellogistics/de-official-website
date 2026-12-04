@@ -1,375 +1,462 @@
-<!DOCTYPE html>
-<html>
-<head>
-   <title>DE ØFFICIAL | Website Design, Digital Solutions & Business Support</title>
-   
-<meta name="description" content="DE ØFFICIAL is a technology and digital innovation company in Nigeria offering professional website design, graphic design, social media services and digital business support.">
 
-   <meta name="keywords" content="DE ØFFICIAL, website design Nigeria, business website design, graphic design, digital solutions, social media services, digital business support">
-   
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DE ØFFICIAL | Website Design, Digital Solutions & Business Support</title>
+
+    <meta name="description" content="DE ØFFICIAL is a technology and digital innovation company in Nigeria offering website design, graphic design, social media services and digital business support.">
+
+    <meta name="keywords" content="DE ØFFICIAL, website design Nigeria, business website design, graphic design, digital solutions">
 
     <style>
-        
-/* DE ØFFICIAL — BLUE AND WHITE DESIGN */
+        * {
+            box-sizing: border-box;
+        }
 
-* {
-    box-sizing: border-box;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, sans-serif;
-    background: #f4f8fc;
-    color: #243247;
-    line-height: 1.6;
-}
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f8fc;
+            color: #243247;
+            line-height: 1.6;
+        }
 
-header {
-    background: #ffffff;
-    color: #123b70;
-    padding: 25px 20px;
-    text-align: center;
-    border-bottom: 3px solid #1769aa;
-}
+        header {
+            background: #ffffff;
+            color: #123b70;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #1769aa;
+        }
 
-header h1 {
-    color: #123b70;
-    margin-bottom: 8px;
-}
+        header h2,
+        h2 {
+            color: #123b70;
+        }
 
-nav {
-    background: #123b70;
-    padding: 15px;
-    text-align: center;
-}
+        nav {
+            background: #123b70;
+            padding: 15px;
+            text-align: center;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 8px;
-    font-weight: bold;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 7px;
+            font-weight: bold;
+            display: inline-block;
+        }
 
-nav a:hover {
-    color: #8ecbff;
-}
+        nav a:hover {
+            color: #8ecbff;
+        }
 
-section {
-    background: #ffffff;
-    margin: 25px auto;
-    padding: 30px 20px;
-    max-width: 1100px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
-}
+        section {
+            background: #ffffff;
+            margin: 25px auto;
+            padding: 30px 20px;
+            max-width: 1100px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+            scroll-margin-top: 15px;
+        }
 
-h2 {
-    color: #123b70;
-}
+        h3 {
+            color: #1769aa;
+        }
 
-p {
-    color: #45566d;
-}
+        p {
+            color: #45566d;
+        }
 
-.hero {
-    padding: 75px 25px;
-    text-align: center;
-    background: linear-gradient(135deg, #e8f3ff, #ffffff);
-    border-radius: 12px;
-    border: 1px solid #d5e5f5;
-}
+        .hero {
+            padding: 75px 25px;
+            text-align: center;
+            background: linear-gradient(135deg, #e8f3ff, #ffffff);
+            border: 1px solid #d5e5f5;
+        }
 
-.hero-label {
-    color: #1769aa;
-    font-weight: bold;
-    letter-spacing: 3px;
-    font-size: 13px;
-}
+        .hero-logo {
+            text-align: center;
+            margin: 0 auto 40px;
+            width: 100%;
+            padding-top: 20px;
+        }
 
-.hero h1 {
-    color: #123b70;
-    font-size: 42px;
-    line-height: 1.2;
-    margin: 20px 0;
-}
+        .hero-logo img {
+            display: block;
+            width: 320px;
+            max-width: 90%;
+            height: auto;
+            margin: 0 auto;
+            object-fit: contain;
+        }
 
-.hero h2 {
-    color: #123b70;
-}
+        .hero-label {
+            color: #1769aa;
+            font-weight: bold;
+            letter-spacing: 3px;
+            font-size: 13px;
+        }
 
-.hero-description {
-    max-width: 700px;
-    margin: 15px auto;
-    font-size: 17px;
-}
+        .hero h1 {
+            color: #123b70;
+            font-size: 42px;
+            line-height: 1.2;
+            margin: 20px 0;
+        }
 
-.hero-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 30px;
-}
+        .hero-description {
+            max-width: 700px;
+            margin: 15px auto;
+            font-size: 17px;
+        }
 
-.button {
-    background: #1769aa;
-    color: white;
-    border: 2px solid #1769aa;
-    padding: 13px 22px;
-    border-radius: 6px;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
-    font-weight: bold;
-}
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
 
-.button:hover {
-    background: #123b70;
-    border-color: #123b70;
-}
+        .hero-bottom {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #1769aa;
+            font-weight: bold;
+        }
 
-.secondary-button {
-    background: white;
-    color: #1769aa;
-}
+        .button,
+        button {
+            background: #1769aa;
+            color: white;
+            border: 2px solid #1769aa;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 14px;
+        }
 
-.secondary-button:hover {
-    background: #e8f3ff;
-    color: #123b70;
-}
+        .button:hover,
+        button:hover {
+            background: #123b70;
+            border-color: #123b70;
+        }
 
-.hero-bottom {
-    margin-top: 30px;
-    font-size: 14px;
-    color: #1769aa;
-    font-weight: bold;
-}
+        .secondary-button {
+            background: white;
+            color: #1769aa;
+        }
 
-button,
-.btn {
-    background: #1769aa;
-    color: white;
-    border: none;
-    padding: 12px 22px;
-    border-radius: 6px;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
-}
+        .card-container,
+        .pricing-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 18px;
+        }
 
-button:hover,
-.btn:hover {
-    background: #123b70;
-}
+        .card,
+        .price-card {
+            background: #ffffff;
+            border: 1px solid #d5e5f5;
+            padding: 20px;
+            border-radius: 10px;
+        }
 
-.card {
-    background: #ffffff;
-    border: 1px solid #d5e5f5;
-    padding: 20px;
-    margin: 15px 0;
-    border-radius: 10px;
-}
+        .card-icon {
+            font-size: 28px;
+        }
 
-img {
-    max-width: 100%;
-}
+        .price-card {
+            display: flex;
+            flex-direction: column;
+        }
 
-.social-links a {
-    color: #1769aa;
-    margin: 8px;
-    text-decoration: none;
-}
+        .price-card.featured {
+            border: 2px solid #1769aa;
+        }
 
-.footer-links {
-    margin: 25px 0;
-}
+        .price {
+            color: #1769aa;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
 
-.footer-links a {
-    color: white;
-    text-decoration: none;
-    margin: 7px;
-    display: inline-block;
-    font-weight: bold;
-}
+        .price-card ul {
+            padding-left: 20px;
+            color: #45566d;
+        }
 
-.footer-links a:hover {
-    color: #8ecbff;
-}
+        .price-card li {
+            margin-bottom: 7px;
+        }
 
-.footer-project a {
-    color: #8ecbff;
-    font-weight: bold;
-    text-decoration: none;
-}
+        .price-card .button {
+            margin-top: auto;
+            text-align: center;
+        }
 
-footer,
-.site-footer {
-    background: #123b70;
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-    margin-top: 30px;
-}
+        .price-note,
+        .policy-card {
+            background: #e8f3ff;
+            border-left: 4px solid #1769aa;
+            padding: 18px;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
 
-footer p,
-.site-footer p {
-    color: white;
-}
+        .enquiry-form {
+            max-width: 750px;
+            margin: 25px auto;
+        }
 
-@media screen and (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 6px;
-        font-size: 14px;
-    }
+        .form-group {
+            margin-bottom: 18px;
+        }
 
-    .hero h1 {
-        font-size: 32px;
-    }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+            color: #123b70;
+        }
 
-    section {
-        margin: 15px 10px;
-        padding: 22px 15px;
-    }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #cbd8e6;
+            border-radius: 6px;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            background: white;
+            color: #243247;
+        }
 
-    .hero {
-        padding: 35px 15px;
-    }
-}
-/* CENTRED HOMEPAGE LOGO */
-.hero-logo {
-    text-align: center;
-    margin: 0 auto 40px;
-    width: 100%;
-    padding-top: 20px;
-}
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
 
-.hero-logo img {
-    display: block;
-    width: 320px;
-    max-width: 90%;
-    height: auto;
-    margin: 0 auto;
-    object-fit: contain;
-}
+        .enquiry-form button {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+        }
 
-       /* DE ØFFICIAL DARK THEME */
+        .form-note {
+            font-size: 13px;
+            text-align: center;
+        }
 
-body.dark-theme {
-    background: #101722;
-    color: #e5eaf2;
-}
+        .social-links a {
+            color: #1769aa;
+            margin: 8px;
+            text-decoration: none;
+        }
 
-body.dark-theme header {
-    background: #172334;
-    color: #8ecbff;
-}
+        .footer-links {
+            margin: 25px 0;
+        }
 
-body.dark-theme header h2,
-body.dark-theme h2,
-body.dark-theme .hero h1,
-body.dark-theme .hero h2,
-body.dark-theme h3 {
-    color: #8ecbff;
-}
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 7px;
+            display: inline-block;
+            font-weight: bold;
+        }
 
-body.dark-theme nav {
-    background: #080f19;
-}
+        .footer-links a:hover {
+            color: #8ecbff;
+        }
 
-body.dark-theme section,
-body.dark-theme .card {
-    background: #172334;
-    color: #e5eaf2;
-    border-color: #30445d;
-}
+        .footer-project a {
+            color: #8ecbff;
+            font-weight: bold;
+            text-decoration: none;
+        }
 
-body.dark-theme p {
-    color: #c4d0df;
-}
+        footer {
+            background: #123b70;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 30px;
+        }
 
-body.dark-theme .hero {
-    background: linear-gradient(135deg, #172b43, #101722);
-    border-color: #30445d;
-}
+        footer p {
+            color: white;
+        }
 
-body.dark-theme .hero-label,
-body.dark-theme .hero-bottom {
-    color: #8ecbff;
-}
+        .theme-toggle {
+            margin: 12px;
+            padding: 10px 16px;
+            border-radius: 25px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
 
-body.dark-theme .secondary-button {
-    background: #172334;
-    color: #8ecbff;
-    border-color: #8ecbff;
-}
+        /* DARK THEME */
 
-body.dark-theme .social-links a {
-    color: #8ecbff;
-}
+        body.dark-theme {
+            background: #101722;
+            color: #e5eaf2;
+        }
 
-body.dark-theme footer,
-body.dark-theme .site-footer {
-    background: #080f19;
-}
+        body.dark-theme header {
+            background: #172334;
+            color: #8ecbff;
+        }
 
-body.dark-theme button,
-body.dark-theme .btn {
-    background: #1769aa;
-    color: white;
-}
-/* LOGO VISIBILITY IN DARK MODE */
+        body.dark-theme header h2,
+        body.dark-theme h2,
+        body.dark-theme h3 {
+            color: #8ecbff;
+        }
 
-body.dark-theme .hero-logo img {
-    background: #ffffff;
-    border-radius: 12px;
-    padding: 8px;
-}
-       
-/* THEME SWITCH BUTTON */
+        body.dark-theme nav {
+            background: #080f19;
+        }
 
-.theme-toggle {
-    margin: 12px;
-    padding: 10px 16px;
-    border-radius: 25px;
-    background: #1769aa;
-    color: white;
-    border: none;
-    font-weight: bold;
-    cursor: pointer;
-}
-       
- </style>
+        body.dark-theme section,
+        body.dark-theme .card,
+        body.dark-theme .price-card {
+            background: #172334;
+            color: #e5eaf2;
+            border-color: #30445d;
+        }
+
+        body.dark-theme p,
+        body.dark-theme .price-card ul {
+            color: #c4d0df;
+        }
+
+        body.dark-theme .hero {
+            background: linear-gradient(135deg, #172b43, #101722);
+            border-color: #30445d;
+        }
+
+        body.dark-theme .hero h1,
+        body.dark-theme .hero-label,
+        body.dark-theme .hero-bottom {
+            color: #8ecbff;
+        }
+
+        body.dark-theme .hero-logo img {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 8px;
+        }
+
+        body.dark-theme .price {
+            color: #8ecbff;
+        }
+
+        body.dark-theme .price-note,
+        body.dark-theme .policy-card {
+            background: #20344b;
+            border-color: #496789;
+            color: #e5eaf2;
+        }
+
+        body.dark-theme .form-group label {
+            color: #8ecbff;
+        }
+
+        body.dark-theme .form-group input,
+        body.dark-theme .form-group select,
+        body.dark-theme .form-group textarea {
+            background: #101722;
+            color: white;
+            border-color: #496789;
+        }
+
+        body.dark-theme .secondary-button {
+            background: #172334;
+            color: #8ecbff;
+            border-color: #8ecbff;
+        }
+
+        body.dark-theme .social-links a {
+            color: #8ecbff;
+        }
+
+        body.dark-theme footer {
+            background: #080f19;
+        }
+
+        @media screen and (max-width: 600px) {
+            nav a {
+                font-size: 13px;
+                margin: 5px;
+            }
+
+            .hero {
+                padding: 35px 15px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            section {
+                margin: 15px 10px;
+                padding: 22px 15px;
+            }
+
+            .price {
+                font-size: 27px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-   
 <header>
     <h2>DE ØFFICIAL</h2>
 
-   <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
-    🌙 Dark Mode
-</button>
-   
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
+        🌙 Dark Mode
+    </button>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#founder">Founder</a>
         <a href="#skills">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#projects">Projects</a>
+        <a href="#quote">Get a Quote</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <section id="home" class="hero">
 
-   <div class="hero-logo">
-    <img src="https://raw.githubusercontent.com/lionparcellogistics/de-official-website/main/7A25B093-A3DB-4D78-8520-FBFD1F014E6D.png" alt="DE ØFFICIAL Logo">
-</div>
-   
+    <div class="hero-logo">
+        <img src="https://raw.githubusercontent.com/lionparcellogistics/de-official-website/main/7A25B093-A3DB-4D78-8520-FBFD1F014E6D.png" alt="DE ØFFICIAL Logo">
+    </div>
+
     <p class="hero-label">WELCOME TO DE ØFFICIAL</p>
 
     <h1>Digital Solutions.<br>Built for Growth.</h1>
@@ -387,13 +474,9 @@ body.dark-theme .hero-logo img {
     </p>
 
     <div class="hero-actions">
-        <a href="#skills" class="button">
-            Explore Our Services
-        </a>
-
-        <a href="#projects" class="button secondary-button">
-            View Our Projects
-        </a>
+        <a href="#skills" class="button">Explore Our Services</a>
+        <a href="#projects" class="button secondary-button">View Our Projects</a>
+        <a href="#pricing" class="button">View Our Prices</a>
     </div>
 
     <p class="hero-bottom">
@@ -402,9 +485,10 @@ body.dark-theme .hero-logo img {
 
 </section>
 
-   
 <section id="about">
+
     <h2>About DE ØFFICIAL</h2>
+
     <p>
         DE ØFFICIAL is a Technology & Digital Innovation
         Company dedicated to creating digital solutions,
@@ -412,6 +496,7 @@ body.dark-theme .hero-logo img {
         technology-driven services that empower individuals,
         businesses and organisations.
     </p>
+
     <p>
         Our ambition goes beyond providing digital services.
         We aim to build a forward-thinking technology brand
@@ -419,7 +504,9 @@ body.dark-theme .hero-logo img {
         creates opportunities and contributes to the
         advancement of the digital economy.
     </p>
+
     <div class="card-container">
+
         <div class="card">
             <div class="card-icon">🏢</div>
             <h3>Who We Are</h3>
@@ -431,6 +518,7 @@ body.dark-theme .hero-logo img {
                 in an increasingly connected world.
             </p>
         </div>
+
         <div class="card">
             <div class="card-icon">💡</div>
             <h3>What We Do</h3>
@@ -442,6 +530,7 @@ body.dark-theme .hero-logo img {
                 designed to address real-world needs.
             </p>
         </div>
+
         <div class="card">
             <div class="card-icon">🎯</div>
             <h3>Our Mission</h3>
@@ -452,6 +541,7 @@ body.dark-theme .hero-logo img {
                 that create meaningful value.
             </p>
         </div>
+
         <div class="card">
             <div class="card-icon">🚀</div>
             <h3>Our Vision</h3>
@@ -463,6 +553,7 @@ body.dark-theme .hero-logo img {
                 make a lasting impact.
             </p>
         </div>
+
         <div class="card">
             <div class="card-icon">🤝</div>
             <h3>Our Commitment</h3>
@@ -474,6 +565,7 @@ body.dark-theme .hero-logo img {
                 of the people and businesses we serve.
             </p>
         </div>
+
         <div class="card">
             <div class="card-icon">🌍</div>
             <h3>Our Approach</h3>
@@ -485,35 +577,28 @@ body.dark-theme .hero-logo img {
                 and tomorrow's possibilities.
             </p>
         </div>
+
     </div>
 </section>
 
 <section id="founder">
+
     <h2>Meet the Founder</h2>
-    <div style="
-        max-width: 250px;
-        height: 260px;
-        margin: 25px auto;
-        border: 2px dashed #1769aa;
-        border-radius: 12px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        background: #e8f3ff;
-        color: #1769aa;
-        padding: 15px;
-    ">
+
+    <div style="max-width:250px;height:260px;margin:25px auto;border:2px dashed #1769aa;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;background:#e8f3ff;color:#1769aa;padding:15px;">
         Founder Photograph Coming Soon
     </div>
+
     <h2 style="text-align:center;">
         CHUKWUNENYE OLUEBUBE DIVINE
     </h2>
+
     <p style="text-align:center;">
         <strong>Founder & Chief Executive Officer (CEO)</strong>
         <br>
         DE ØFFICIAL
     </p>
+
     <div class="card">
         <h3>Personal Background</h3>
         <p>
@@ -524,14 +609,16 @@ body.dark-theme .hero-logo img {
             into meaningful opportunities.
         </p>
     </div>
+
     <div class="card">
         <h3>My Roots</h3>
         <p>
             Ebenator Ekwe,
-Isu Local Government Area,
-Imo State, Nigeria.
+            Isu Local Government Area,
+            Imo State, Nigeria.
         </p>
     </div>
+
     <div class="card">
         <h3>Educational Background</h3>
         <p>
@@ -542,6 +629,7 @@ Imo State, Nigeria.
             to further develop my knowledge and practical skills.
         </p>
     </div>
+
     <div class="card">
         <h3>Interest in Technology and Business</h3>
         <p>
@@ -552,6 +640,7 @@ Imo State, Nigeria.
             opportunities that create value.
         </p>
     </div>
+
     <div class="card">
         <h3>Why I Founded DE ØFFICIAL</h3>
         <p>
@@ -562,6 +651,7 @@ Imo State, Nigeria.
             technology and innovation.
         </p>
     </div>
+
     <div class="card">
         <h3>My Mission</h3>
         <p>
@@ -571,6 +661,7 @@ Imo State, Nigeria.
             goals and embrace new opportunities.
         </p>
     </div>
+
     <div class="card">
         <h3>My Long-Term Vision</h3>
         <p>
@@ -581,6 +672,7 @@ Imo State, Nigeria.
             and around the world.
         </p>
     </div>
+
     <div class="card">
         <h3>A Message to Visitors</h3>
         <p>
@@ -591,8 +683,9 @@ Imo State, Nigeria.
             difference in the lives of individuals and businesses.
         </p>
     </div>
+
 </section>
-    
+
 <section id="skills">
 
     <h2>Our Digital Services</h2>
@@ -604,103 +697,394 @@ Imo State, Nigeria.
         digital presence in Nigeria and beyond.
     </p>
 
-    <div class="card">
+    <div class="card-container">
 
-        <div class="card-icon">🌐</div>
-        <h3>Personal Website Design</h3>
-        <p>
-            Professional personal websites for individuals
-            who want to showcase their profiles, skills,
-            achievements and professional identity online.
-        </p>
+        <div class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Personal Website Design</h3>
+            <p>
+                Professional personal websites for individuals
+                who want to showcase their profiles, skills,
+                achievements and professional identity online.
+            </p>
+        </div>
 
-    </div>
+        <div class="card">
+            <div class="card-icon">🏢</div>
+            <h3>Business Website Design</h3>
+            <p>
+                Modern and responsive websites for businesses,
+                brands and entrepreneurs looking to attract
+                customers and grow their online presence.
+            </p>
+        </div>
 
-    <div class="card">
+        <div class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Graphic Design & Flyers</h3>
+            <p>
+                Creative promotional flyers, business graphics,
+                advertising designs and visual content that
+                communicate your brand professionally.
+            </p>
+        </div>
 
-        <div class="card-icon">🏢</div>
-        <h3>Business Website Design</h3>
-        <p>
-            Modern and responsive websites for businesses,
-            brands and entrepreneurs looking to attract
-            customers and grow their online presence.
-        </p>
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Social Media Services</h3>
+            <p>
+                Digital support to help individuals and
+                businesses improve their social media presence,
+                promote their services and reach more people.
+            </p>
+        </div>
 
-    </div>
+        <div class="card">
+            <div class="card-icon">🔐</div>
+            <h3>VPN Subscriptions</h3>
+            <p>
+                VPN subscription services to support private
+                and secure internet connectivity.
+            </p>
+        </div>
 
-    <div class="card">
+        <div class="card">
+            <div class="card-icon">🌍</div>
+            <h3>International Virtual Numbers</h3>
+            <p>
+                Access to international virtual number services
+                for eligible communication and digital business
+                needs, subject to provider availability.
+            </p>
+        </div>
 
-        <div class="card-icon">🎨</div>
-        <h3>Graphic Design & Flyers</h3>
-        <p>
-            Creative promotional flyers, business graphics,
-            advertising designs and visual content that
-            communicate your brand professionally.
-        </p>
-
-    </div>
-
-    <div class="card">
-
-        <div class="card-icon">📱</div>
-        <h3>Social Media Services</h3>
-        <p>
-            Digital support to help individuals and
-            businesses improve their social media presence,
-            promote their services and reach more people.
-        </p>
-
-    </div>
-
-    <div class="card">
-
-        <div class="card-icon">🔐</div>
-        <h3>VPN Subscriptions</h3>
-        <p>
-            VPN subscription services to support private
-            and secure internet connectivity.
-        </p>
-
-    </div>
-
-    <div class="card">
-
-        <div class="card-icon">🌍</div>
-        <h3>International Virtual Numbers</h3>
-        <p>
-            Access to international virtual number services
-            for eligible communication and digital business
-            needs, subject to provider availability.
-        </p>
-
-    </div>
-
-    <div class="card">
-
-        <div class="card-icon">💼</div>
-        <h3>Digital Business Support</h3>
-        <p>
-            Practical digital assistance for entrepreneurs
-            and businesses, helping them use online tools
-            and technology more effectively.
-        </p>
+        <div class="card">
+            <div class="card-icon">💼</div>
+            <h3>Digital Business Support</h3>
+            <p>
+                Practical digital assistance for entrepreneurs
+                and businesses, helping them use online tools
+                and technology more effectively.
+            </p>
+        </div>
 
     </div>
 
-    <p style="text-align:center; margin-top:25px;">
+    <p style="text-align:center;margin-top:25px;">
         <strong>Need a digital solution for your business?</strong>
     </p>
 
     <p style="text-align:center;">
-        <a href="#contact" class="button">
-            Contact DE ØFFICIAL
-        </a>
+        <a href="#quote" class="button">Request a Quote</a>
     </p>
 
 </section>
-   
+
+<!-- SERVICES AND PRICING -->
+
+<section id="pricing">
+
+    <h2>Our Services & Pricing</h2>
+
+    <p>
+        We believe in transparent pricing and professional
+        service delivery. Explore our packages and choose
+        the solution that best fits your needs.
+    </p>
+
+    <h3>1. Website Design Packages</h3>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+            <div class="card-icon">🌐</div>
+            <h3>Starter Website</h3>
+            <div class="price">₦80,000</div>
+            <p>Suitable for individuals and small businesses.</p>
+            <ul>
+                <li>One-page professional website</li>
+                <li>Business or personal information</li>
+                <li>About and services sections</li>
+                <li>WhatsApp contact button</li>
+                <li>Mobile-friendly design</li>
+                <li>One round of revisions</li>
+                <li>5–7 working days estimated delivery</li>
+            </ul>
+            <a href="#quote" class="button">Request This Package</a>
+        </div>
+
+        <div class="price-card featured">
+            <div class="card-icon">🏢</div>
+            <h3>Business Website</h3>
+            <div class="price">₦180,000</div>
+            <p>Suitable for growing businesses and brands.</p>
+            <ul>
+                <li>Up to 5 website pages</li>
+                <li>Professional business design</li>
+                <li>About, Services and Projects pages</li>
+                <li>Contact page</li>
+                <li>WhatsApp integration</li>
+                <li>Basic contact form</li>
+                <li>Mobile-friendly design</li>
+                <li>Basic SEO setup</li>
+                <li>Two rounds of revisions</li>
+                <li>10–14 working days estimated delivery</li>
+            </ul>
+            <a href="#quote" class="button">Request This Package</a>
+        </div>
+
+        <div class="price-card">
+            <div class="card-icon">🚀</div>
+            <h3>Premium Website</h3>
+            <div class="price">₦300,000</div>
+            <p>Suitable for established and expanding businesses.</p>
+            <ul>
+                <li>Up to 8 website pages</li>
+                <li>Enhanced custom design</li>
+                <li>Professional business presentation</li>
+                <li>Contact and enquiry forms</li>
+                <li>WhatsApp integration</li>
+                <li>Basic SEO setup</li>
+                <li>Mobile-friendly design</li>
+                <li>Three rounds of revisions</li>
+                <li>15–21 working days estimated delivery</li>
+            </ul>
+            <a href="#quote" class="button">Request This Package</a>
+        </div>
+
+    </div>
+
+    <div class="price-note">
+        <strong>Website package note:</strong>
+        Domain registration, hosting, paid software,
+        e-commerce, online payments, customer login systems
+        and advanced integrations are not automatically
+        included. These requirements will receive a separate
+        quotation before work begins.
+    </div>
+
+    <h3>2. Graphic Design & Flyers</h3>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+            <h3>Single Flyer</h3>
+            <div class="price">₦5,000</div>
+            <p>One promotional flyer design.</p>
+            <a href="#quote" class="button">Request Design</a>
+        </div>
+
+        <div class="price-card">
+            <h3>5 Flyer Designs</h3>
+            <div class="price">₦20,000</div>
+            <p>Five creative promotional designs.</p>
+            <a href="#quote" class="button">Request Designs</a>
+        </div>
+
+        <div class="price-card">
+            <h3>10 Social Media Designs</h3>
+            <div class="price">₦30,000</div>
+            <p>Ten branded social media graphics.</p>
+            <a href="#quote" class="button">Request Designs</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Basic Logo Design</h3>
+            <div class="price">₦15,000</div>
+            <p>Basic logo design for individuals and businesses.</p>
+            <a href="#quote" class="button">Request Logo</a>
+        </div>
+
+    </div>
+
+    <h3>3. Social Media Packages</h3>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+            <h3>Basic Package</h3>
+            <div class="price">₦30,000</div>
+            <p>8 social media post designs per month.</p>
+            <a href="#quote" class="button">Request Package</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Business Package</h3>
+            <div class="price">₦45,000</div>
+            <p>12 social media post designs per month.</p>
+            <a href="#quote" class="button">Request Package</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium Package</h3>
+            <div class="price">₦70,000</div>
+            <p>20 social media post designs per month.</p>
+            <a href="#quote" class="button">Request Package</a>
+        </div>
+
+    </div>
+
+    <p>
+        Social media package prices cover the agreed post
+        designs. Advertising budgets, account management,
+        publishing and additional services are quoted separately.
+    </p>
+
+    <h3>4. Additional Digital Services</h3>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>VPN Subscriptions</h3>
+            <p>
+                Pricing depends on the subscription provider,
+                plan and duration. Contact us for a quotation.
+            </p>
+            <a href="#quote" class="button">Enquire Now</a>
+        </div>
+
+        <div class="card">
+            <h3>International Virtual Numbers</h3>
+            <p>
+                Pricing depends on country, provider,
+                availability and subscription duration.
+            </p>
+            <a href="#quote" class="button">Enquire Now</a>
+        </div>
+
+        <div class="card">
+            <h3>Digital Business Support</h3>
+            <p>
+                Custom pricing based on the type of assistance
+                and requirements of your business.
+            </p>
+            <a href="#quote" class="button">Enquire Now</a>
+        </div>
+
+    </div>
+
+    <div class="policy-card">
+        <h3>Our Pricing & Payment Policy</h3>
+
+        <p>
+            At DE ØFFICIAL, we believe in honest pricing,
+            transparency and long-term customer relationships.
+            Our service prices are clearly communicated before
+            work begins.
+        </p>
+
+        <p>
+            <strong>Full payment is required before a project
+            or monthly service begins.</strong> We do not
+            commence work based on promises of future payment
+            or instalment arrangements.
+        </p>
+
+        <p>
+            Once a quotation has been accepted, the agreed
+            price remains unchanged for the stated project
+            scope. Additional services, changes in requirements
+            and third-party costs will be discussed and approved
+            before additional charges apply.
+        </p>
+
+        <p>
+            If DE ØFFICIAL is unable to deliver an agreed
+            service, any applicable refund or cancellation
+            will be handled fairly according to the written
+            project agreement.
+        </p>
+
+        <p>
+            Our standard prices may be reviewed from time
+            to time. Existing accepted quotations will be
+            honoured according to their agreed terms.
+        </p>
+    </div>
+
+</section>
+
+<!-- CUSTOMER ENQUIRY FORM -->
+
+<section id="quote">
+
+    <h2>Request a Quote</h2>
+
+    <p>
+        Interested in working with DE ØFFICIAL?
+        Tell us what you need. We will review your
+        requirements and discuss the next steps with you.
+    </p>
+
+    <form class="enquiry-form" onsubmit="sendQuoteRequest(event)">
+
+        <div class="form-group">
+            <label for="quoteName">Your Full Name</label>
+            <input type="text" id="quoteName" required placeholder="Enter your name">
+        </div>
+
+        <div class="form-group">
+            <label for="quoteContact">Your Phone Number or Email</label>
+            <input type="text" id="quoteContact" required placeholder="How can we reach you?">
+        </div>
+
+        <div class="form-group">
+            <label for="quoteService">Service Required</label>
+            <select id="quoteService" required>
+                <option value="">Select a service</option>
+                <option>Starter Website - ₦80,000</option>
+                <option>Business Website - ₦180,000</option>
+                <option>Premium Website - ₦300,000</option>
+                <option>Single Flyer - ₦5,000</option>
+                <option>5 Flyer Designs - ₦20,000</option>
+                <option>10 Social Media Designs - ₦30,000</option>
+                <option>Basic Logo Design - ₦15,000</option>
+                <option>Social Media Basic - ₦30,000 monthly</option>
+                <option>Social Media Business - ₦45,000 monthly</option>
+                <option>Social Media Premium - ₦70,000 monthly</option>
+                <option>VPN Subscription</option>
+                <option>International Virtual Number</option>
+                <option>Digital Business Support</option>
+                <option>Other / Custom Project</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="quoteBudget">Estimated Budget (Optional)</label>
+            <select id="quoteBudget">
+                <option value="Not specified">Prefer not to say</option>
+                <option>Below ₦50,000</option>
+                <option>₦50,000 – ₦100,000</option>
+                <option>₦100,000 – ₦200,000</option>
+                <option>₦200,000 – ₦300,000</option>
+                <option>Above ₦300,000</option>
+                <option>To be discussed</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="quoteDetails">Tell Us About Your Project</label>
+            <textarea id="quoteDetails" required placeholder="Describe what you need and any important requirements."></textarea>
+        </div>
+
+        <button type="submit">
+            Send Enquiry Through WhatsApp
+        </button>
+
+        <p class="form-note">
+            Your enquiry will open in WhatsApp for you to review
+            and send. Submitting this form does not place an order
+            or require payment.
+        </p>
+
+    </form>
+
+</section>
+
 <section id="projects">
+
     <h2>Our Projects & Innovations</h2>
+
     <p>
         At DE ØFFICIAL, we believe in turning ideas
         into practical technology solutions. Our projects
@@ -708,8 +1092,9 @@ Imo State, Nigeria.
         and building digital platforms that create value
         for individuals and businesses.
     </p>
+
     <div class="card-container">
-        <!-- FLAGSHIP PROJECT -->
+
         <div class="card">
             <div class="card-icon">🚚</div>
             <h3>LION PARCEL LOGISTICS</h3>
@@ -719,16 +1104,13 @@ Imo State, Nigeria.
                 customer management, parcel verification
                 and shipment tracking.
             </p>
-            <p>
-                <strong>Project Status: In Development</strong>
-            </p>
+            <p><strong>Project Status: In Development</strong></p>
             <a href="https://lion-parcel-logistics-sqb6.netlify.app/"
-               class="button"
-               target="_blank">
+               class="button" target="_blank">
                 Explore LION PARCEL LOGISTICS
             </a>
         </div>
-        <!-- DIGITAL PLATFORM -->
+
         <div class="card">
             <div class="card-icon">💻</div>
             <h3>DE ØFFICIAL Digital Platform</h3>
@@ -738,16 +1120,13 @@ Imo State, Nigeria.
                 website design, creative services and
                 technology-driven business support.
             </p>
-            <p>
-                <strong>Project Status: Live</strong>
-            </p>
+            <p><strong>Project Status: Live</strong></p>
             <a href="https://lionparcellogistics.github.io/de-official-website/"
-               class="button"
-               target="_blank">
+               class="button" target="_blank">
                 Visit DE ØFFICIAL
             </a>
         </div>
-        <!-- FUTURE INNOVATIONS -->
+
         <div class="card">
             <div class="card-icon">🚀</div>
             <h3>Future Technology Innovations</h3>
@@ -756,13 +1135,12 @@ Imo State, Nigeria.
                 software, digital products and smart technology
                 solutions across different industries.
             </p>
-            <p>
-                <strong>Project Status: Planned</strong>
-            </p>
+            <p><strong>Project Status: Planned</strong></p>
         </div>
+
     </div>
+
 </section>
- 
 
 <section id="contact">
 
@@ -782,80 +1160,55 @@ Imo State, Nigeria.
     <div class="card-container">
 
         <div class="card">
-
             <div class="card-icon">📩</div>
-
             <h3>Business Enquiries</h3>
-
             <p>
                 Contact us by email for professional
                 services, project discussions,
                 partnerships and collaborations.
             </p>
-
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=oluebubedivine44@gmail.com"
-               class="button"
-               target="_blank">
+               class="button" target="_blank">
                 Send an Email
             </a>
-
         </div>
 
         <div class="card">
-
             <div class="card-icon">📱</div>
-
             <h3>WhatsApp Support</h3>
-
             <p>
                 Need quick assistance or want to
                 discuss a project? Chat with us
                 directly on WhatsApp.
             </p>
-
             <a href="https://wa.me/2349076250775"
-               class="button"
-               target="_blank">
+               class="button" target="_blank">
                 Chat on WhatsApp
             </a>
-
         </div>
 
         <div class="card">
-
             <div class="card-icon">🌐</div>
-
             <h3>Our Social Platforms</h3>
-
             <p>
                 Follow DE ØFFICIAL and stay connected
                 with our updates, services and
                 digital innovations.
             </p>
-
             <div class="social-links">
-
                 <a href="https://www.tiktok.com/@rapherri665"
-                   target="_blank">
-                    TikTok
-                </a>
+                   target="_blank">TikTok</a>
 
                 <a href="https://t.me/oluebubedivine01"
-                   target="_blank">
-                    Telegram
-                </a>
-
+                   target="_blank">Telegram</a>
             </div>
-
         </div>
 
     </div>
 
 </section>
 
-   
-
-<footer class="site-footer">
+<footer>
 
     <h2>DE ØFFICIAL</h2>
 
@@ -869,80 +1222,100 @@ Imo State, Nigeria.
     </p>
 
     <div class="footer-links">
-
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#founder">Founder</a>
         <a href="#skills">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#projects">Projects</a>
+        <a href="#quote">Get a Quote</a>
         <a href="#contact">Contact</a>
-
     </div>
 
     <div class="footer-project">
-
         <p><strong>Featured Project</strong></p>
-
         <a href="https://lion-parcel-logistics-sqb6.netlify.app/"
            target="_blank">
             LION PARCEL LOGISTICS
         </a>
-
     </div>
 
-    <p>
-        Building Digital Solutions for a Better Future.
-    </p>
+    <p>Building Digital Solutions for a Better Future.</p>
 
-    <p>
-        © 2026 DE ØFFICIAL. All Rights Reserved.
-    </p>
+    <p>© 2026 DE ØFFICIAL. All Rights Reserved.</p>
 
-    <a href="#home">Back to Top ↑</a>
+    <a href="#home" style="color:white;">Back to Top ↑</a>
 
 </footer>
 
-   <script>
+<script>
 
-function toggleTheme() {
+    function toggleTheme() {
 
-    document.body.classList.toggle("dark-theme");
+        document.body.classList.toggle("dark-theme");
 
-    const button = document.getElementById("themeToggle");
+        const button = document.getElementById("themeToggle");
 
-    if (document.body.classList.contains("dark-theme")) {
-        button.innerHTML = "☀️ Light Mode";
-    } else {
-        button.innerHTML = "🌙 Dark Mode";
+        if (document.body.classList.contains("dark-theme")) {
+            button.innerHTML = "☀️ Light Mode";
+        } else {
+            button.innerHTML = "🌙 Dark Mode";
+        }
+
     }
 
-}
+    // AUTOMATIC PHONE THEME DETECTION
 
-// AUTOMATIC PHONE THEME DETECTION
+    const phoneTheme = window.matchMedia("(prefers-color-scheme: dark)");
 
-const phoneTheme = window.matchMedia("(prefers-color-scheme: dark)");
+    function applyPhoneTheme(event) {
 
-function applyPhoneTheme(event) {
+        document.body.classList.toggle("dark-theme", event.matches);
 
-    document.body.classList.toggle("dark-theme", event.matches);
+        const button = document.getElementById("themeToggle");
 
-    const button = document.getElementById("themeToggle");
+        if (event.matches) {
+            button.innerHTML = "☀️ Light Mode";
+        } else {
+            button.innerHTML = "🌙 Dark Mode";
+        }
 
-    if (event.matches) {
-        button.innerHTML = "☀️ Light Mode";
-    } else {
-        button.innerHTML = "🌙 Dark Mode";
     }
 
-}
+    applyPhoneTheme(phoneTheme);
 
-// Apply phone theme when website opens
-applyPhoneTheme(phoneTheme);
+    phoneTheme.addEventListener("change", applyPhoneTheme);
 
-// Detect changes when phone theme changes
-phoneTheme.addEventListener("change", applyPhoneTheme);
+    // WHATSAPP ENQUIRY FORM
+
+    function sendQuoteRequest(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("quoteName").value.trim();
+        const contact = document.getElementById("quoteContact").value.trim();
+        const service = document.getElementById("quoteService").value;
+        const budget = document.getElementById("quoteBudget").value;
+        const details = document.getElementById("quoteDetails").value.trim();
+
+        const message =
+            "Hello DE ØFFICIAL,%0A%0A" +
+            "I would like to make a service enquiry.%0A%0A" +
+            "Name: " + encodeURIComponent(name) + "%0A" +
+            "Contact: " + encodeURIComponent(contact) + "%0A" +
+            "Service Required: " + encodeURIComponent(service) + "%0A" +
+            "Estimated Budget: " + encodeURIComponent(budget) + "%0A" +
+            "Project Details: " + encodeURIComponent(details) +
+            "%0A%0AI look forward to hearing from you.";
+
+        const whatsappURL =
+            "https://wa.me/2349076250775?text=" + message;
+
+        window.location.href = whatsappURL;
+
+    }
 
 </script>
-   
+
 </body>
 </html>
