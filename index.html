@@ -1,440 +1,502 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>DE ØFFICIAL | Website Design, Digital Solutions & Business Support</title>
-
-    <meta name="description" content="DE ØFFICIAL is a Nigerian technology and digital innovation company offering professional website design for individuals, entrepreneurs and businesses, business websites, online stores, graphic design, social media services and digital business support in Nigeria and beyond.">
-
-    <meta name="keywords" content="DE ØFFICIAL, website design Nigeria, business website design, graphic design, digital solutions">
-
-    <style>
-        * { box-sizing: border-box; }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f8fc;
-            color: #243247;
-            line-height: 1.6;
-        }
-
-        header {
-            background: #ffffff;
-            color: #123b70;
-            padding: 20px;
-            text-align: center;
-            border-bottom: 3px solid #1769aa;
-        }
-
-        header h2, h2 { color: #123b70; }
-
-        nav {
-            background: #123b70;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 7px;
-            font-weight: bold;
-            display: inline-block;
-        }
-
-        nav a:hover { color: #8ecbff; }
-
-        section {
-            background: #ffffff;
-            margin: 25px auto;
-            padding: 30px 20px;
-            max-width: 1100px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
-            scroll-margin-top: 15px;
-        }
-
-        h3 { color: #1769aa; }
-        p { color: #45566d; }
-
-        .hero {
-            padding: 75px 25px;
-            text-align: center;
-            background: linear-gradient(135deg, #e8f3ff, #ffffff);
-            border: 1px solid #d5e5f5;
-        }
-
-        .hero-logo {
-            text-align: center;
-            margin: 0 auto 40px;
-            width: 100%;
-            padding-top: 20px;
-        }
-
-        .hero-logo img {
-            display: block;
-            width: 320px;
-            max-width: 90%;
-            height: auto;
-            margin: 0 auto;
-            object-fit: contain;
-        }
-
-        .hero-label {
-            color: #1769aa;
-            font-weight: bold;
-            letter-spacing: 3px;
-            font-size: 13px;
-        }
-
-        .hero h1 {
-            color: #123b70;
-            font-size: 42px;
-            line-height: 1.2;
-            margin: 20px 0;
-        }
-
-        .hero-description {
-            max-width: 700px;
-            margin: 15px auto;
-            font-size: 17px;
-        }
-
-        .hero-actions {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 30px;
-        }
-
-        .hero-bottom {
-            margin-top: 30px;
-            font-size: 14px;
-            color: #1769aa;
-            font-weight: bold;
-        }
-
-        .button, button {
-            background: #1769aa;
-            color: white;
-            border: 2px solid #1769aa;
-            padding: 12px 20px;
-            border-radius: 6px;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            font-weight: bold;
-            font-size: 14px;
-        }
-
-        .button:hover, button:hover {
-            background: #123b70;
-            border-color: #123b70;
-        }
-
-        .secondary-button {
-            background: white;
-            color: #1769aa;
-        }
-
-        .card-container, .pricing-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 18px;
-        }
-
-        .card, .price-card {
-            background: #ffffff;
-            border: 1px solid #d5e5f5;
-            padding: 20px;
-            border-radius: 10px;
-        }
-
-        .card-icon { font-size: 28px; }
-
-        .price-card {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .price-card.featured { border: 2px solid #1769aa; }
-
-        .price {
-            color: #1769aa;
-            font-size: 30px;
-            font-weight: bold;
-            margin: 10px 0;
-        }
-
-        .price-card ul {
-            padding-left: 20px;
-            color: #45566d;
-        }
-
-        .price-card li { margin-bottom: 7px; }
-
-        .price-card .button {
-            margin-top: auto;
-            text-align: center;
-        }
-
-        .price-note, .policy-card {
-            background: #e8f3ff;
-            border-left: 4px solid #1769aa;
-            padding: 18px;
-            margin: 20px 0;
-            border-radius: 6px;
-        }
-
-        .enquiry-form {
-            max-width: 750px;
-            margin: 25px auto;
-        }
-
-        .form-group { margin-bottom: 18px; }
-
-        .form-group label {
-            display: block;
-            font-weight: bold;
-            margin-bottom: 7px;
-            color: #123b70;
-        }
-
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
-            width: 100%;
-            padding: 13px;
-            border: 1px solid #cbd8e6;
-            border-radius: 6px;
-            font-size: 15px;
-            font-family: Arial, sans-serif;
-            background: white;
-            color: #243247;
-        }
-
-        .form-group textarea {
-            min-height: 120px;
-            resize: vertical;
-        }
-
-        .enquiry-form button {
-            width: 100%;
-            padding: 15px;
-            font-size: 16px;
-        }
-
-        .form-note {
-            font-size: 13px;
-            text-align: center;
-        }
-
-        .social-links a {
-            color: #1769aa;
-            margin: 8px;
-            text-decoration: none;
-        }
-
-        .footer-links { margin: 25px 0; }
-
-        .footer-links a {
-            color: white;
-            text-decoration: none;
-            margin: 7px;
-            display: inline-block;
-            font-weight: bold;
-        }
-
-        .footer-links a:hover { color: #8ecbff; }
-
-        .footer-project a {
-            color: #8ecbff;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        footer {
-            background: #123b70;
-            color: white;
-            text-align: center;
-            padding: 30px 15px;
-            margin-top: 30px;
-        }
-
-        footer p { color: white; }
-
-        .theme-toggle {
-            margin: 12px;
-            padding: 10px 16px;
-            border-radius: 25px;
-            background: #1769aa;
-            color: white;
-            border: none;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        /* DARK THEME */
-
-        body.dark-theme {
-            background: #101722;
-            color: #e5eaf2;
-        }
-
-        body.dark-theme header {
-            background: #172334;
-            color: #8ecbff;
-        }
-
-        body.dark-theme header h2,
-        body.dark-theme h2,
-        body.dark-theme h3 {
-            color: #8ecbff;
-        }
-
-        body.dark-theme nav { background: #080f19; }
-
-        body.dark-theme section,
-        body.dark-theme .card,
-        body.dark-theme .price-card {
-            background: #172334;
-            color: #e5eaf2;
-            border-color: #30445d;
-        }
-
-        body.dark-theme p,
-        body.dark-theme .price-card ul {
-            color: #c4d0df;
-        }
-
-        body.dark-theme .hero {
-            background: linear-gradient(135deg, #172b43, #101722);
-            border-color: #30445d;
-        }
-
-        body.dark-theme .hero h1,
-        body.dark-theme .hero-label,
-        body.dark-theme .hero-bottom {
-            color: #8ecbff;
-        }
-
-        body.dark-theme .hero-logo img {
-            background: #ffffff;
-            border-radius: 12px;
-            padding: 8px;
-        }
-
-        body.dark-theme .price { color: #8ecbff; }
-
-        body.dark-theme .price-note,
-        body.dark-theme .policy-card {
-            background: #20344b;
-            border-color: #496789;
-            color: #e5eaf2;
-        }
-
-        body.dark-theme .form-group label { color: #8ecbff; }
-
-        body.dark-theme .form-group input,
-        body.dark-theme .form-group select,
-        body.dark-theme .form-group textarea {
-            background: #101722;
-            color: white;
-            border-color: #496789;
-        }
-
-        body.dark-theme .secondary-button {
-            background: #172334;
-            color: #8ecbff;
-            border-color: #8ecbff;
-        }
-
-        body.dark-theme .social-links a { color: #8ecbff; }
-
-        body.dark-theme footer { background: #080f19; }
-
-        @media screen and (max-width: 600px) {
-            nav a {
-                font-size: 13px;
-                margin: 5px;
-            }
-
-            .hero { padding: 35px 15px; }
-            .hero h1 { font-size: 32px; }
-
-            section {
-                margin: 15px 10px;
-                padding: 22px 15px;
-            }
-
-            .price { font-size: 27px; }
-        }
-
-        .founder-photo {
-            width: 250px;
-            height: 280px;
-            margin: 25px auto;
-            overflow: hidden;
-            border-radius: 15px;
-            border: 4px solid #1769aa;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-            background: #e8f3ff;
-        }
-
-        .founder-photo img {
-            width: 100%;
-            height: 100%;
-            display: block;
-            object-fit: cover;
-            object-position: center;
-        }
-    </style>
-
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GBXETFKJM2"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-GBXETFKJM2');
-    </script>
-
-    <!-- DE ØFFICIAL Organization Information for Google -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "DE ØFFICIAL",
-      "alternateName": "DE OFFICIAL",
-      "url": "https://lionparcellogistics.github.io/de-official-website/",
-      "logo": "https://raw.githubusercontent.com/lionparcellogistics/de-official-website/main/7A25B093-A3DB-4D78-8520-FBFD1F014E6D.png",
-      "description": "DE ØFFICIAL is a Nigerian Technology and Digital Innovation Company providing professional website design, graphic design, digital business support and technology-driven solutions.",
-      "email": "oluebubedivine44@gmail.com",
-      "telephone": "+2349076250775",
-      "sameAs": [
-        "https://www.tiktok.com/@rapherri665",
-        "https://t.me/oluebubedivine01"
-      ],
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "Nigeria"
-        },
-        {
-          "@type": "Place",
-          "name": "International"
-        }
-      ]
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DE ØFFICIAL | Website Design, Digital Solutions & Business Support</title>
+
+<meta name="description" content="DE ØFFICIAL is a Nigerian Technology and Digital Innovation Company offering professional website design, online stores, graphic design, social media services and digital business support in Nigeria and beyond.">
+
+<meta name="keywords" content="DE ØFFICIAL, website design Nigeria, business website design, graphic design, digital solutions">
+
+<meta name="theme-color" content="#1769aa">
+
+<link rel="preload" as="image" href="B1E92E4D-5464-45B8-BDD5-B84C7C140159.png">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #243247;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    color: #123b70;
+    padding: 18px 12px;
+    text-align: center;
+    border-bottom: 3px solid #1769aa;
+}
+
+header h2 {
+    color: #123b70;
+    margin: 8px;
+}
+
+nav {
+    background: #123b70;
+    padding: 13px 8px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 6px;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8ecbff;
+}
+
+section {
+    background: #ffffff;
+    margin: 25px auto;
+    padding: 30px 22px;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    scroll-margin-top: 15px;
+}
+
+h2 {
+    color: #123b70;
+}
+
+h3 {
+    color: #1769aa;
+}
+
+p {
+    color: #45566d;
+}
+
+.hero {
+    padding: 65px 22px;
+    text-align: center;
+    background: linear-gradient(135deg, #e8f3ff, #ffffff);
+    border: 1px solid #d5e5f5;
+}
+
+.hero-logo {
+    margin: 0 auto 30px;
+    width: 100%;
+}
+
+.hero-logo img {
+    display: block;
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.hero-label {
+    color: #1769aa;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    color: #123b70;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 17px;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.hero-bottom {
+    margin-top: 28px;
+    font-size: 14px;
+    color: #1769aa;
+    font-weight: bold;
+}
+
+.button,
+button {
+    background: #1769aa;
+    color: white;
+    border: 2px solid #1769aa;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.button:hover,
+button:hover {
+    background: #123b70;
+    border-color: #123b70;
+}
+
+.secondary-button {
+    background: white;
+    color: #1769aa;
+}
+
+.card-container,
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card,
+.price-card {
+    background: #ffffff;
+    border: 1px solid #d5e5f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card-icon {
+    font-size: 28px;
+}
+
+.price-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-card.featured {
+    border: 2px solid #1769aa;
+}
+
+.price {
+    color: #1769aa;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.price-card ul {
+    padding-left: 20px;
+    color: #45566d;
+}
+
+.price-card li {
+    margin-bottom: 7px;
+}
+
+.price-card .button {
+    margin-top: auto;
+    text-align: center;
+}
+
+.price-note,
+.policy-card {
+    background: #e8f3ff;
+    border-left: 4px solid #1769aa;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.enquiry-form {
+    max-width: 750px;
+    margin: 25px auto;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #123b70;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd8e6;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #243247;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.enquiry-form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+}
+
+.form-note {
+    font-size: 13px;
+    text-align: center;
+}
+
+.social-links a {
+    color: #1769aa;
+    margin: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 7px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    color: #8ecbff;
+}
+
+.footer-project a {
+    color: #8ecbff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    color: white;
+}
+
+.theme-toggle {
+    margin: 12px;
+    padding: 10px 16px;
+    border-radius: 25px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.founder-photo {
+    width: 250px;
+    height: 280px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 4px solid #1769aa;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    background: #e8f3ff;
+}
+
+.founder-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* DARK THEME */
+
+body.dark-theme {
+    background: #101722;
+    color: #e5eaf2;
+}
+
+body.dark-theme header {
+    background: #172334;
+    color: #8ecbff;
+}
+
+body.dark-theme header h2,
+body.dark-theme h2,
+body.dark-theme h3 {
+    color: #8ecbff;
+}
+
+body.dark-theme nav {
+    background: #080f19;
+}
+
+body.dark-theme section,
+body.dark-theme .card,
+body.dark-theme .price-card {
+    background: #172334;
+    color: #e5eaf2;
+    border-color: #30445d;
+}
+
+body.dark-theme p,
+body.dark-theme .price-card ul {
+    color: #c4d0df;
+}
+
+body.dark-theme .hero {
+    background: linear-gradient(135deg, #172b43, #101722);
+    border-color: #30445d;
+}
+
+body.dark-theme .hero h1,
+body.dark-theme .hero-label,
+body.dark-theme .hero-bottom {
+    color: #8ecbff;
+}
+
+body.dark-theme .hero-logo img {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+body.dark-theme .price {
+    color: #8ecbff;
+}
+
+body.dark-theme .price-note,
+body.dark-theme .policy-card {
+    background: #20344b;
+    border-color: #496789;
+    color: #e5eaf2;
+}
+
+body.dark-theme .form-group label {
+    color: #8ecbff;
+}
+
+body.dark-theme .form-group input,
+body.dark-theme .form-group select,
+body.dark-theme .form-group textarea {
+    background: #101722;
+    color: white;
+    border-color: #496789;
+}
+
+body.dark-theme .secondary-button {
+    background: #172334;
+    color: #8ecbff;
+    border-color: #8ecbff;
+}
+
+body.dark-theme .social-links a {
+    color: #8ecbff;
+}
+
+body.dark-theme footer {
+    background: #080f19;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        font-size: 13px;
+        margin: 5px;
     }
-    </script>
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    section {
+        margin: 15px 10px;
+        padding: 22px 15px;
+    }
+
+    .price {
+        font-size: 27px;
+    }
+}
+</style>
+
+<!-- GOOGLE ANALYTICS -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GBXETFKJM2"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'G-GBXETFKJM2');
+</script>
+
+<!-- DE ØFFICIAL ORGANIZATION INFORMATION -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DE ØFFICIAL",
+  "alternateName": "DE OFFICIAL",
+  "url": "https://lionparcellogistics.github.io/de-official-website/",
+  "logo": "https://raw.githubusercontent.com/lionparcellogistics/de-official-website/main/7A25B093-A3DB-4D78-8520-FBFD1F014E6D.png",
+  "description": "DE ØFFICIAL is a Nigerian Technology and Digital Innovation Company providing professional website design, graphic design, digital business support and technology-driven solutions.",
+  "email": "oluebubedivine44@gmail.com",
+  "telephone": "+2349076250775",
+  "sameAs": [
+    "https://www.tiktok.com/@rapherri665",
+    "https://t.me/oluebubedivine01"
+  ],
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Nigeria"
+    },
+    {
+      "@type": "Place",
+      "name": "International"
+    }
+  ]
+}
+</script>
+
 </head>
 
 <body>
@@ -459,10 +521,17 @@
     </nav>
 </header>
 
+<!-- HOME -->
+
 <section id="home" class="hero">
 
     <div class="hero-logo">
-        <img src="https://raw.githubusercontent.com/lionparcellogistics/de-official-website/main/7A25B093-A3DB-4D78-8520-FBFD1F014E6D.png" alt="DE ØFFICIAL Logo">
+        <img
+            src="https://raw.githubusercontent.com/lionparcellogistics/de-official-website/main/7A25B093-A3DB-4D78-8520-FBFD1F014E6D.png"
+            alt="DE ØFFICIAL Logo"
+            width="320"
+            height="auto"
+            fetchpriority="high">
     </div>
 
     <p class="hero-label">WELCOME TO DE ØFFICIAL</p>
@@ -492,6 +561,8 @@
     </p>
 
 </section>
+
+<!-- ABOUT -->
 
 <section id="about">
 
@@ -589,6 +660,8 @@
     </div>
 </section>
 
+<!-- FOUNDER -->
+
 <section id="founder">
 
     <h2>Meet the Founder</h2>
@@ -597,7 +670,11 @@
         <img
             src="B1E92E4D-5464-45B8-BDD5-B84C7C140159.png"
             alt="CHUKWUNENYE OLUEBUBE DIVINE, Founder and CEO of DE ØFFICIAL"
-            loading="lazy">
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+            width="250"
+            height="280">
     </div>
 
     <h2 style="text-align:center;">
@@ -614,7 +691,7 @@
         <a href="https://lionparcellogistics.github.io/chukwunenye-oluebube-divine/"
            target="_blank"
            rel="noopener noreferrer"
-           style="display:inline-block;background:#1769aa;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;">
+           class="button">
             Visit My Personal Website →
         </a>
     </div>
@@ -705,6 +782,8 @@
     </div>
 
 </section>
+
+<!-- SERVICES -->
 
 <section id="skills">
 
@@ -800,7 +879,7 @@
 
 </section>
 
-<!-- SERVICES AND PRICING -->
+<!-- PRICING -->
 
 <section id="pricing">
 
@@ -984,6 +1063,7 @@
     </div>
 
     <div class="policy-card">
+
         <h3>Our Pricing & Payment Policy</h3>
 
         <p>
@@ -1020,11 +1100,12 @@
             to time. Existing accepted quotations will be
             honoured according to their agreed terms.
         </p>
+
     </div>
 
 </section>
 
-<!-- CUSTOMER ENQUIRY FORM -->
+<!-- QUOTE FORM -->
 
 <section id="quote">
 
@@ -1101,6 +1182,8 @@
 
 </section>
 
+<!-- PROJECTS -->
+
 <section id="projects">
 
     <h2>Our Projects & Innovations</h2>
@@ -1126,7 +1209,9 @@
             </p>
             <p><strong>Project Status: In Development</strong></p>
             <a href="https://lion-parcel-logistics.oluebubedivine44.workers.dev/"
-               class="button" target="_blank">
+               class="button"
+               target="_blank"
+               rel="noopener noreferrer">
                 Explore LION PARCEL LOGISTICS
             </a>
         </div>
@@ -1142,7 +1227,9 @@
             </p>
             <p><strong>Project Status: Live</strong></p>
             <a href="https://lionparcellogistics.github.io/de-official-website/"
-               class="button" target="_blank">
+               class="button"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit DE ØFFICIAL
             </a>
         </div>
@@ -1161,6 +1248,8 @@
     </div>
 
 </section>
+
+<!-- CONTACT -->
 
 <section id="contact">
 
@@ -1188,7 +1277,9 @@
                 partnerships and collaborations.
             </p>
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=oluebubedivine44@gmail.com"
-               class="button" target="_blank">
+               class="button"
+               target="_blank"
+               rel="noopener noreferrer">
                 Send an Email
             </a>
         </div>
@@ -1202,7 +1293,9 @@
                 directly on WhatsApp.
             </p>
             <a href="https://wa.me/2349076250775"
-               class="button" target="_blank">
+               class="button"
+               target="_blank"
+               rel="noopener noreferrer">
                 Chat on WhatsApp
             </a>
         </div>
@@ -1215,18 +1308,23 @@
                 with our updates, services and
                 digital innovations.
             </p>
+
             <div class="social-links">
                 <a href="https://www.tiktok.com/@rapherri665"
-                   target="_blank">TikTok</a>
+                   target="_blank"
+                   rel="noopener noreferrer">TikTok</a>
 
                 <a href="https://t.me/oluebubedivine01"
-                   target="_blank">Telegram</a>
+                   target="_blank"
+                   rel="noopener noreferrer">Telegram</a>
             </div>
         </div>
 
     </div>
 
 </section>
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -1255,7 +1353,8 @@
     <div class="footer-project">
         <p><strong>Featured Project</strong></p>
         <a href="https://lion-parcel-logistics.oluebubedivine44.workers.dev/"
-           target="_blank">
+           target="_blank"
+           rel="noopener noreferrer">
             LION PARCEL LOGISTICS
         </a>
     </div>
@@ -1270,70 +1369,69 @@
 
 <script>
 
-    function toggleTheme() {
+/* THEME SWITCH */
 
-        document.body.classList.toggle("dark-theme");
+function updateThemeButton() {
+    const button = document.getElementById("themeToggle");
 
-        const button = document.getElementById("themeToggle");
+    if (!button) return;
 
-        if (document.body.classList.contains("dark-theme")) {
-            button.innerHTML = "☀️ Light Mode";
-        } else {
-            button.innerHTML = "🌙 Dark Mode";
-        }
-
+    if (document.body.classList.contains("dark-theme")) {
+        button.textContent = "☀️ Light Mode";
+    } else {
+        button.textContent = "🌙 Dark Mode";
     }
+}
 
-    // AUTOMATIC PHONE THEME DETECTION
+function toggleTheme() {
+    document.body.classList.toggle("dark-theme");
+    updateThemeButton();
+}
 
-    const phoneTheme = window.matchMedia("(prefers-color-scheme: dark)");
+/* AUTOMATIC PHONE THEME DETECTION */
 
-    function applyPhoneTheme(event) {
+const phoneTheme = window.matchMedia("(prefers-color-scheme: dark)");
 
-        document.body.classList.toggle("dark-theme", event.matches);
+function applyPhoneTheme(event) {
+    document.body.classList.toggle("dark-theme", event.matches);
+    updateThemeButton();
+}
 
-        const button = document.getElementById("themeToggle");
+applyPhoneTheme(phoneTheme);
 
-        if (event.matches) {
-            button.innerHTML = "☀️ Light Mode";
-        } else {
-            button.innerHTML = "🌙 Dark Mode";
-        }
-
-    }
-
-    applyPhoneTheme(phoneTheme);
-
+if (phoneTheme.addEventListener) {
     phoneTheme.addEventListener("change", applyPhoneTheme);
+} else if (phoneTheme.addListener) {
+    phoneTheme.addListener(applyPhoneTheme);
+}
 
-    // WHATSAPP ENQUIRY FORM
+/* WHATSAPP ENQUIRY FORM */
 
-    function sendQuoteRequest(event) {
+function sendQuoteRequest(event) {
+    event.preventDefault();
 
-        event.preventDefault();
+    const name = document.getElementById("quoteName").value.trim();
+    const contact = document.getElementById("quoteContact").value.trim();
+    const service = document.getElementById("quoteService").value;
+    const budget = document.getElementById("quoteBudget").value;
+    const details = document.getElementById("quoteDetails").value.trim();
 
-        const name = document.getElementById("quoteName").value.trim();
-        const contact = document.getElementById("quoteContact").value.trim();
-        const service = document.getElementById("quoteService").value;
-        const budget = document.getElementById("quoteBudget").value;
-        const details = document.getElementById("quoteDetails").value.trim();
+    const message =
+        "Hello DE ØFFICIAL,\n\n" +
+        "I would like to make a service enquiry.\n\n" +
+        "Name: " + name + "\n" +
+        "Contact: " + contact + "\n" +
+        "Service Required: " + service + "\n" +
+        "Estimated Budget: " + budget + "\n" +
+        "Project Details: " + details +
+        "\n\nI look forward to hearing from you.";
 
-        const message =
-            "Hello DE ØFFICIAL,%0A%0A" +
-            "I would like to make a service enquiry.%0A%0A" +
-            "Name: " + encodeURIComponent(name) + "%0A" +
-            "Contact: " + encodeURIComponent(contact) + "%0A" +
-            "Service Required: " + encodeURIComponent(service) + "%0A" +
-            "Estimated Budget: " + encodeURIComponent(budget) + "%0A" +
-            "Project Details: " + encodeURIComponent(details) +
-            "%0A%0AI look forward to hearing from you.";
+    const whatsappURL =
+        "https://wa.me/2349076250775?text=" +
+        encodeURIComponent(message);
 
-        const whatsappURL =
-            "https://wa.me/2349076250775?text=" + message;
-
-        window.location.href = whatsappURL;
-
-    }
+    window.location.href = whatsappURL;
+}
 
 </script>
 
